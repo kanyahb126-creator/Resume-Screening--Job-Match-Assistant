@@ -45,3 +45,4 @@ def compare_skills(resume, job_description):
     ]
 
     return matched, missing
+"python"
